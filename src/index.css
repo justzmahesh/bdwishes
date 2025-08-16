@@ -1,0 +1,12 @@
+/* Tailwind v4: just import the plugin CSS */
+@import "tailwindcss";
+
+/* full-height layout baseline */
+html, body, #root { height: 100%; }
+
+/* hearts keyframe we’ll use later */
+@keyframes heartFloat {
+  0% { transform: translate(var(--x,0), var(--y,0)) scale(0.6) rotate(45deg); opacity: 0; }
+  10% { opacity: 0.9; }
+  100% { transform: translate(var(--xEnd,0), -120vh) scale(1) rotate(45deg); opacity: 0; }
+}
