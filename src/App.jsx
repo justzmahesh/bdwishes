@@ -301,34 +301,29 @@ export default function App() {
               <MemoriesShowcase
                 items={[
                   {
-                    img: "/images/bd1.jpg",
+                    img: "/images/pic3.jpg",
                     title: "First Sight",
                     text: "That first glance said everything.",
                   },
                   {
-                    img: "/images/first-hug.jpg",
+                    img: "/images/pic1.jpg",
                     title: "First Hug",
                     text: "Safe, soft, exactly right.",
                   },
                   {
-                    img: "/images/first-kiss.jpg",
+                    img: "/images/pic2.jpg",
                     title: "First Kiss",
                     text: "Fireworks & butterflies.",
                   },
                   {
-                    img: "/images/first-trip.jpg",
+                    img: "/images/pic4.jpg",
                     title: "First Trip",
                     text: "Wrong turns, perfect memories.",
                   },
                   {
-                    img: "/images/first-song.jpg",
-                    title: "Our Song",
-                    text: "On repeat since forever.",
-                  },
-                  {
-                    img: "/images/this-surprise.jpg",
+                    img: "/images/pic5.jpg",
                     title: "This Surprise",
-                    text: "A tiny web party just for you!",
+                    text: "Would love to celebrate more with you!",
                   },
                 ]}
                 autoplay
